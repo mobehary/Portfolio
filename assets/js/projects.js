@@ -7,8 +7,11 @@
   const container = document.getElementById('projects-container');
   if (!container) return;
 
-  // Category comes from the JSON; default to 'development' for legacy entries
+  // Category comes from the JSON's `isSupport` boolean; default to
+  // 'development' for legacy entries that don't have the field yet
+  // (also accepts an older `category: 'support'` string for backward compat).
   function categorize(p) {
+    if (typeof p.isSupport === 'boolean') return p.isSupport ? 'support' : 'development';
     return p.category === 'support' ? 'support' : 'development';
   }
 
@@ -22,22 +25,13 @@
       .filter(t => t.toLowerCase() !== 'and');
   }
 
+  // The admin panel is disabled, and localStorage should never override the
+  // real projects.json — clear any stale copy left over from before so it
+  // can't silently take priority again.
   const STORAGE_KEY = 'pf_projects_v1';
-  function loadLocal() {
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (!raw) return null;
-      const parsed = JSON.parse(raw);
-      return Array.isArray(parsed) ? parsed : null;
-    } catch (e) { return null; }
-  }
+  try { localStorage.removeItem(STORAGE_KEY); } catch (e) { /* ignore */ }
 
-  // Prefer local working copy (from /admin) over the file, so newly-added
-  // projects appear immediately without re-deploying projects.json.
-  const local = loadLocal();
-  const projectsPromise = local
-    ? Promise.resolve(local)
-    : fetch('assets/data/projects.json').then(r => r.json());
+  const projectsPromise = fetch('assets/data/projects.json').then(r => r.json());
 
   projectsPromise
     .then(projects => {
@@ -76,9 +70,16 @@
         `;
       }).join('');
 
-      // Filter count
-      const allCount = document.querySelector('.pf-filter-count[data-count="all"]');
-      if (allCount) allCount.textContent = ' (' + reversed.length + ')';
+      // Filter counts (all / development / support)
+      const counts = { all: reversed.length, development: 0, support: 0 };
+      reversed.forEach(p => { counts[p._cat] = (counts[p._cat] || 0) + 1; });
+
+      document.querySelectorAll('.pf-filter-count').forEach(el => {
+        const key = el.getAttribute('data-count');
+        if (key && counts[key] !== undefined) {
+          el.textContent = ' (' + counts[key] + ')';
+        }
+      });
 
       // Modal
       const modalEl = document.getElementById('projectModal');

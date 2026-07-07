@@ -8,7 +8,8 @@
         "link": "https://www.alqemam.com/en/solutions/q%cc%88-event",
         "description": "An integrated platform for managing events between attendees and organizers (later converted to a software as a service)",
         "tools": "HTML5, CSS3, JavaScript, JQuery, Bootstrap 4, Gulp.js, Fontawesome and owl-carousel",
-        "startDate": "Nov 2020 - Jan 2021"
+        "startDate": "Nov 2020 - Jan 2021",
+        "isSupport": false
     },
     {
         "id": 2,
@@ -19,7 +20,8 @@
         "link": "https://odawi.online/",
         "description": "An introductory website for an online pharmacy application in the Sultanate of Oman",
         "tools": "HTML5, CSS3, JavaScript, JQuery, Ajax, Bootstrap 5, Fontawesome and Owl-carousel",
-        "startDate": "Feb 2021"
+        "startDate": "Feb 2021",
+        "isSupport": false
     },
     {
         "id": 3,
@@ -30,7 +32,8 @@
         "link": "https://www.alqemam.com/products/qportal/",
         "description": "A complete online system for designing and building websites. It allows users to create web and mobile-friendly websites using simple online tools to customize the website without the need for any technical background.",
         "tools": "HTML5, CSS3, JavaScript, JQuery, Bootstrap 5, Fontawesome October CMS, PHP, Twig, mySQL, Google map and other October CMS Plugins",
-        "startDate": "Jan 2021 - Mar 2023"
+        "startDate": "Jan 2021 - Mar 2023",
+        "isSupport": false
     },
     {
         "id": 4,
@@ -41,7 +44,8 @@
         "link": "https://shadensa.com",
         "description": "An online platform for freelance work for two types of users (clients - skilled professionals) that allows clients to submit a service request from professionals and also allows professionals to submit bids for clients' requests and display their previous work.",
         "tools": "HTML5, Sass, JavaScript, Jquery, Bootstrap 5, PHP, Wow.js, File input, Sweetalert2, Nice select and Owl-carousel",
-        "startDate": "Apr 2023 - Jun 2023"
+        "startDate": "Apr 2023 - Jun 2023",
+        "isSupport": false
     },
     {
         "id": 5,
@@ -52,7 +56,8 @@
         "link": "https://narsian.sa",
         "description": "An e-commerce website for selling cosmetics and booking women's beauty salons, equipped with a management control panel that works as an ERP System.",
         "tools": "HTML5, CSS3, JavaScript, JQuery, Bootstrap 5, Fontawesome, owl-carousel, easy-zoom, html2pdf, magnific-popup, slick-carousel, wizard-form and wow.js",
-        "startDate": "May 2023 - Jul 2023"
+        "startDate": "May 2023 - Jul 2023",
+        "isSupport": false
     },
     {
         "id": 6,
@@ -63,7 +68,8 @@
         "link": "https://www.rental.sa/",
         "description": "Platform for renting photography equipment",
         "tools": "HTML5, CSS3, JavaScript, JQuery, Bootstrap 5, Vue.js, Vuex, Fontawesome, vue3-carousel and wow.js",
-        "startDate": "May 2023 - Jun 2023"
+        "startDate": "May 2023 - Jun 2023",
+        "isSupport": false
     },
     {
         "id": 7,
@@ -74,7 +80,8 @@
         "link": "https://www.final.sa/",
         "description": "An e-commerce website specializing in selling and renting photography equipment, equipped with a control panel for administrators that facilitates their accounting operations.",
         "tools": "HTML5, CSS3, JavaScript, JQuery, Bootstrap 3, Owl-carousel Fontawesome, Wow.js, Flat-picker and wizard form",
-        "startDate": "Jul 2023 - Oct 2023"
+        "startDate": "Jul 2023 - Oct 2023",
+        "isSupport": false
     },
     {
         "id": 8,
@@ -85,7 +92,8 @@
         "link": "#",
         "description": "A website to display events, their details, and purchase tickets",
         "tools": "HTML5, Sass, Bootstrap 5, TypeScript, Angular, Fontawesome, wow.js and Fancy box",
-        "startDate": "Aug 2023 - Sep 2023"
+        "startDate": "Aug 2023 - Sep 2023",
+        "isSupport": false
     },
     {
         "id": 9,
@@ -96,7 +104,8 @@
         "link": "https://seenpark.sa",
         "description": "A platform for two types of users (clients - venue owners) that allows clients to book studios and filming locations, and also enables venue owners to send offers to clients and display their own locations.",
         "tools": "HTML5, CSS3, JavaScript, Bootstrap-4, Vue.js, Vuetify, Vuex ,owl-carousel, Flat-picker, Date-range-picker and Fontawesome",
-        "startDate": "Jun 2023 - Aug 2023"
+        "startDate": "Jun 2023 - Aug 2023",
+        "isSupport": false
     },
     {
         "id": 10,
@@ -109,7 +118,8 @@
         "link": "https://www.musawir.sa/",
         "description": "An electronic platform that connects two types of users (clients - photographers), allowing clients to book photo sessions and choose photographer that suits them. It also allows photographers to display their work and send offers to clients.",
         "tools": "HTML5, SASS, JavaScript, JQuery, Bootstrap 5, Fontawesome, Flickity carousel, Slick Carousel, Fancy Box, Owl-carousel, File-input, Flat-picker, Date-range-picker and nice-select",
-        "startDate": "Feb 2024 - Nov 2024"
+        "startDate": "Feb 2024 - Nov 2024",
+        "isSupport": false
     },
     {
         "id": 11,
@@ -120,7 +130,8 @@
         "link": "https://www.rekaz.com.sa/",
         "description": "An introductory website for the Rekaz Public Utilities Corporation",
         "tools": "HTML5, SASS, JavaScript, JQuery, Tailwind CSS, Flowbite, Flickity carousel and Fontawesome",
-        "startDate": "Sep 2024"
+        "startDate": "Sep 2024",
+        "isSupport": false
     },
     {
         "id": 12,
@@ -131,7 +142,8 @@
         "link": "https://www.shinesa.co/",
         "description": "An introductory website for a laundry that provides its services to customers by booking the service through the mobile application",
         "tools": "HTML5, CSS3, JavaScript, JQuery, Bootstrap 5, swiper.js, Google map and Fontawesome",
-        "startDate": "Oct 2024"
+        "startDate": "Oct 2024",
+        "isSupport": false
     },
     {
         "id": 13,
@@ -143,7 +155,8 @@
         "link": "https://kenoused.com/",
         "description": "An e-commerce website specializing in selling used photography equipment.",
         "tools": "HTML5, CSS3, JavaScript, Jquery, Bootstrap 5, Fontawesome, Owl-carousel, Fancy box, Sweetalert2 and Wow.js",
-        "startDate": "Oct 2024 - Nov 2024"
+        "startDate": "Oct 2024 - Nov 2024",
+        "isSupport": false
     },
     {
         "id": 14,
@@ -155,7 +168,8 @@
         "link": "https://hojuzaty.com/",
         "description": "An integrated platform for booking flights and tourism offers provided by the administration.",
         "tools": "HTML5, Sass, JavaScript, JQuery, Bootstrap 5, Nice-select, owl-carousel, Fancy box, Fontawesome, Tel-Input, Jquery-repeater and flat-picker",
-        "startDate": "Oct 2024 - Nov 2024"
+        "startDate": "Oct 2024 - Nov 2024",
+        "isSupport": false
     },
     {
         "id": 15,
@@ -166,7 +180,8 @@
         "link": "https://www.tenderjo.com/",
         "description": "A paid platform for publishing tenders and bids across Jordan.",
         "tools": "HTML5,  SASS, JavaScript, JQuery, Bootstrap 5, Wow.js, Nice-select, Fancy box and fontawesome",
-        "startDate": "Oct 2024 - Nov 2024"
+        "startDate": "Oct 2024 - Nov 2024",
+        "isSupport": false
     },
     {
         "id": 16,
@@ -178,7 +193,8 @@
         "link": "https://store.ertahapp.com/login",
         "description": "A reservations dashboard that allows owners of halls, chalets, and other places to advertise their services to customers.",
         "tools": "HTML5, SASS, ES6, Nuxt 3, PrimeVue, Bootstrap 5, Tailwind CSS, Google map, Pinia, Socket.io and Fontawesome",
-        "startDate": "Oct 2024 - Dec 2024"
+        "startDate": "Oct 2024 - Dec 2024",
+        "isSupport": false
     },
     {
         "id": 17,
@@ -190,7 +206,8 @@
         "link": "https://store.wtid-sa.com/login",
         "description": "A dashboard for service providers in the engineering and construction fields to facilitate their communication with customers.",
         "tools": "HTML5, SASS, ES6, Tailwind CSS, Nuxt 3, PrimeVue, E-Charts, I18n, Vue-cal, Google map, Fontawesome, Firebase, Socket.io, Vue-3 carousel, Axios and Pinia store",
-        "startDate": "Jan 2025 - Mar 2025"
+        "startDate": "Jan 2025 - Mar 2025",
+        "isSupport": false
     },
     {
         "id": 18,
@@ -202,7 +219,8 @@
         "link": "https://pickup-sa.com/stores_dashboard/login",
         "description": "A dashboard for restaurant owners who can register and add branches and products to receive orders and follow up on order status with customers.",
         "tools": "HTML5, SASS, JavaScript, JQuery, Bootstrap 5, Google map, Sweetalert2, Select2, Fancy box and Fontawesome",
-        "startDate": "Mar 2025 - Apr 2025"
+        "startDate": "Mar 2025 - Apr 2025",
+        "isSupport": false
     },
     {
         "id": 19,
@@ -213,7 +231,8 @@
         "link": "https://hasilah.co/",
         "description": "An investment platform that enables you to follow investment opportunities from various platforms so you can add your investments and follow their statistics and reports.",
         "tools": "HTML5, SASS, ES6, Tailwind CSS, Nuxt 3, PrimeVue, E-Charts, Pinia, vue-3 carousel, Fontawesome, I18n and Firebase",
-        "startDate": "May 2025 - Jul 2025"
+        "startDate": "May 2025 - Jul 2025",
+        "isSupport": false
     },
     {
         "id": 20,
@@ -224,7 +243,8 @@
         "link": "https://website.tam-app.com/",
         "description": "A platform that acts as an intermediary between customers and automotive service providers.",
         "tools": "HTML5, Sass, ES6, Bootstrap 5, Tailwind Css, Nuxt 3, PrimeVue, Pinia store, Firebase, Google maps, I18n, socket.io, Fontawesome and vue-3 carousel",
-        "startDate": "May 2025 - Jul 2025"
+        "startDate": "May 2025 - Jul 2025",
+        "isSupport": false
     },
     {
         "id": 21,
@@ -235,7 +255,8 @@
         "link": "https://power-spare-parts.com/",
         "description": "website specializing in selling auto and motorcycle spare parts, bringing together customers, service providers, and brokers in one place.",
         "tools": "HTML5, CSS3, ES6, Tailwind CSS, Nuxt 3, Nuxt UI, Google maps, Firebase, Pinia, Axios, I18n and Vee-validate",
-        "startDate": "Jun 2025"
+        "startDate": "Jun 2025",
+        "isSupport": true
     },
     {
         "id": 22,
@@ -247,7 +268,8 @@
         "link": "https://store.power-spare-parts.com/",
         "description": "Dashboard for service providers specializing in selling auto and motorcycle spare parts, bringing together customers, service providers, and brokers in one place.",
         "tools": "HTML5, CSS3, ES6, Tailwind CSS, Nuxt 3, Nuxt UI, Google maps, Firebase, Pinia, Axios, I18n and Vee-validate",
-        "startDate": "Jun 2025"
+        "startDate": "Jun 2025",
+        "isSupport": true
     },
     {
         "id": 23,
@@ -258,7 +280,8 @@
         "link": "https://store.wafdeen.4hoste.com/auth/sign-in",
         "description": "A control panel for service providers that allows them to choose a category (categories are pre-defined by the administration), display services to customers, and control request statuses.",
         "tools": "HTML5, CSS3, ES6, Tailwind Css, Nuxt 3, Nuxt UI, Firebase, Google maps, I18n and Pinia store",
-        "startDate": "Jun 2025 - Aug 2025"
+        "startDate": "Jun 2025 - Aug 2025",
+        "isSupport": false
     },
     {
         "id": 24,
@@ -270,7 +293,8 @@
         "link": "https://mobehary.github.io/Aather",
         "description": "An introductory page for a charitable organization that collects surplus meals and food to give to those in need.",
         "tools": "HTML5, CSS3, JavaScript, Bootstrap 5 and JQuery",
-        "startDate": "Aug 2025"
+        "startDate": "Aug 2025",
+        "isSupport": false
     },
     {
         "id": 25,
@@ -282,7 +306,8 @@
         "link": "https://wtid-sa.com/",
         "description": "An introductory page for Watid Foundation to connect clients with various engineering services to complete their projects.",
         "tools": "HTML5, SASS, ES6, Tailwind CSS, Bootstrap 5, Nuxt-3, PrimeVue, I18n, Vue-3 carousel, Swiper.js and Pinia store",
-        "startDate": "OCT 2025"
+        "startDate": "OCT 2025",
+        "isSupport": false
     },
     {
         "id": 26,
@@ -293,7 +318,8 @@
         "link": "https://archorchid.sa/",
         "description": "An interactive platform that allows clients to submit their engineering requests and projects to the company and request site visits to follow up on the implementation of their work.",
         "tools": "HTML5, SASS, TypeScript, Tailwind CSS, Bootstrap 5, Nuxt-3, PrimeVue, Vee-validate, I18n, Lodash, Vue-3 Carousel, Pinia Store, Firebase and Socket.io",
-        "startDate": "Aug 2025 - Oct 2025"
+        "startDate": "Aug 2025 - Oct 2025",
+        "isSupport": false
     },
     {
         "id": 27,
@@ -304,7 +330,8 @@
         "link": "https://provider.jobbycv.com/Auth/Login?returnUrl=%2F",
         "description": "A company control panel that allows registration by subscribing to a package and tracking job applications through added resume templates.",
         "tools": "HTML5, SASS, JavaScript, JQuery, Bootstrap 5, Select2",
-        "startDate": "October 2025"
+        "startDate": "October 2025",
+        "isSupport": false
     },
     {
         "id": 28,
@@ -315,6 +342,67 @@
         "link": "https://power-and-speed.com/",
         "description": "An e-commerce platform for selling motorcycle spare parts within the Kingdom of Saudi Arabia",
         "tools": "HTML5, SASS, ES6, Nuxt-4, Tailwind CSS, Vee-validate, Firebase, Socket.io, Pinia, PrimeVue and Vue-3 Carousel",
-        "startDate": "Nov 2025 - Present"
-    }
-  ]
+        "startDate": "Nov 2025 - Present",
+        "isSupport": false
+    },
+    {
+        "id": 29,
+        "title": "SAST - ساست",
+        "image": "assets/images/project/sast.png",
+        "company": "csit.sa",
+        "companyLogo": "assets/images/company/cs.png",
+        "link": "https://sast.sa/",
+        "description": "A web-based platform for transportation companies that streamlines fleet and trip management. The system enables administrators to manage buses and drivers, assign drivers to vehicles, organize routes and schedules, and create subscription plans. Users can subscribe to transportation packages and access services throughout their active subscription period, providing an efficient and scalable solution for managing transportation operations.",
+        "tools": "HTML5, CSS3, Tailwind CSS, TypeScript, React.js, Next.js, Zustand, PrimeReact, Claude Code and Axios",
+        "startDate": "Apr 2025",
+        "isSupport": false
+    },
+    {
+        "id": 30,
+        "title": "جواهر طيبة",
+        "image": "assets/images/project/Jawaher.png",
+        "company": "csit.sa",
+        "companyLogo": "assets/images/company/cs.png",
+        "link": "https://www.jthot.com/",
+        "description": "An interactive platform for booking flights and hotels around the world from a single place.",
+        "tools": "HTML5, SCSS, JavaScript, JQuery, Bootstrap 5, Fancybox, Fontawesome, Owl-carousel and Cursor",
+        "startDate": "Apr 2025 - May 2025",
+        "isSupport": false
+    },
+    {
+        "id": 31,
+        "title": "مروج",
+        "image": "assets/images/project/Murouj.png",
+        "company": "csit.sa",
+        "companyLogo": "assets/images/company/cs.png",
+        "link": "https://murouj.com/",
+        "description": "An online platform specializing in selling pastries.",
+        "tools": "HTML5, CSS3, Tailwind CSS, ES6, Vue.js 3, Nuxt.js 3, Pinia, PrimeVue, Firebase, Vee-validate, Vue-3 Carousel and Axios",
+        "startDate": "Apr 2026",
+        "isSupport": true
+    },
+    {
+        "id": 32,
+        "title": "بتروواليت",
+        "image": "assets/images/project/petrowallet.svg",
+        "company": "aait.sa",
+        "companyLogo": "assets/images/company/aait.svg",
+        "link": "https://petrowt.com/",
+        "description": "Introduction website and Four dashboards (companies, stations, partners, and employees) where they can register on the platform and benefit from its services.",
+        "tools": "HTML5, CSS3, Tailwind CSS, ES6, Vue.js 3, Nuxt.js 3, Pinia, PrimeVue, Firebase, Vee-validate, Vue-3 Carousel and Axios",
+        "startDate": "Jun 2026",
+        "isSupport": true
+    },
+    {
+        "id": 33,
+        "title": "بتروواليت",
+        "image": "assets/images/project/petrowallet.svg",
+        "company": "aait.sa",
+        "companyLogo": "assets/images/company/aait.svg",
+        "link": "https://petrowt.com/",
+        "description": "Introduction website and Four dashboards (companies, stations, partners, and employees) where they can register on the platform and benefit from its services.",
+        "tools": "HTML5, CSS3, Tailwind CSS, ES6, Vue.js 3, Nuxt.js 3, Pinia, PrimeVue, Firebase, Vee-validate, Vue-3 Carousel and Axios",
+        "startDate": "Jun 2026",
+        "isSupport": true
+    },
+]
